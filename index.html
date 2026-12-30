@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seyre — LSA y Braille para todos</title>
+ <!-- ===== FONTS PLAYFAIR DISPLAY ===== -->
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+ <!-- ===== FONTS MONTSERRAT===== -->
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  <!-- ===== FONTS IA ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ===== SKIP LINK ===== -->
+  <a href="#main-content" class="skip-link">Ir al contenido principal</a>
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" role="banner">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo" aria-label="Seyre — inicio">
+        <img src="Nuevo_logo_SEYRE.png" alt="Seyre — LSA y Braille para todos" class="logo-image">
+      </a>
+      <nav role="navigation" aria-label="Menú principal">
+        <ul class="nav-links">
+          <li><a href="#concientizacion">Divulgación</a></li>
+          <li><a href="#lsa">LSA</a></li>
+          <li><a href="#braille">Braille</a></li>
+          <li><a href="#recursos">Recursos</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn-accesible" id="toggleAccesible" aria-pressed="false" aria-label="Activar modo accesible">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="3"/>
+            <path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/>
+          </svg>
+          Modo Accesible
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MAIN ===== -->
+  <main id="main-content">
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg-dots" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="hero-eyebrow">Comunicación sin barreras</div>
+        <h1 id="hero-title" class="hero-title">
+          Cada mano que habla.<br />
+          Cada punto que narra.
+        </h1>
+        <p class="hero-sub">
+          Aprendé lengua de señas argentina y Braille desde cero. 
+          Conocé el mundo que viven millones de argentinos con discapacidad visual y auditiva.
+        </p>
+        <div class="hero-ctas">
+          <a href="#lsa" class="btn-primary">Empezar con LSA</a>
+          <a href="#braille" class="btn-secondary">Explorar Braille</a>
+        </div>
+        <div class="hero-stats" role="list" aria-label="Estadísticas clave">
+          <div class="stat" role="listitem">
+            <span class="stat-num">20%</span>
+            <span class="stat-label">personas con disc. auditiva en el mundo</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat" role="listitem">
+            <span class="stat-num">28%</span>
+            <span class="stat-label">personas con disc. visual en el mundo</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat" role="listitem">
+            <span class="stat-num">2023</span>
+            <span class="stat-label">LSA reconocida como lengua oficial</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="braille-hero-grid" id="heroBrailleGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===== CONCIENTIZACIÓN ===== -->
+    <section id="concientizacion" class="section-concientizacion" aria-labelledby="concientizacion-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Datos que importan</span>
+          <h2 id="concientizacion-title">La realidad de la discapacidad<br />sensorial en Argentina</h2>
+       </div>
+
+        <div class="cards-data">
+          <article class="card-dato card-auditiva" aria-label="Discapacidad auditiva">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                <line x1="12" y1="19" x2="12" y2="23"/>
+                <line x1="8" y1="23" x2="16" y2="23"/>
+              </svg>
+            </div>
+            <h3>Discapacidad Auditiva</h3>
+            <p>Más del 5 % de la población mundial necesita rehabilitación por pérdida de audición y, para 2050, esa cifra va a superar los 700 millones de personas. Entender esta realidad es el primer paso para construir una sociedad que no deje a nadie afuera.
+            </p>
+            <ul class="dato-lista">
+              <li>Según las previsiones de OMS, casi <strong>2.500 millones</strong> de personas tendrán algún grado de perdida auditiva en 2050</li>
+              <li>Mas de <strong>1.000 millones</strong> de adultos jovenes corren el riesgo de sufrir perdida auditiva permanente y evitable por exposicion a ruidos intensos</li>
+              <li>Cerca del <strong>60%</strong> de los casos de perdida auditiva en niños se deben a causas evitables mediante medidas de salud publica</li>
+              <li>La Lengua de Señas Argentina (LSA) fue reconocida como lengua oficial en <strong>2023</strong></li>
+            </ul>
+          </article>
+
+          <article class="card-dato card-visual" aria-label="Discapacidad visual">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                <circle cx="12" cy="12" r="3"/>
+                <line x1="1" y1="1" x2="23" y2="23"/>
+              </svg>
+            </div>
+            <h3>Discapacidad Visual</h3>
+            <p>La visión es fundamental en todas las etapas de la vida. Cuando se pierde de forma parcial o total, se ve afectada la formación académica, el trabajo y la participación social. Conocer esta realidad es el primer paso hacia entornos más inclusivos.</p>
+            <ul class="dato-lista">
+              <li>Al menos <strong>2.200 M</strong> de personas en el mundo presentan algun deterioro de la vision, segun la OMS (2026) </li>
+              <li>La mitad de los casos podrian haberse evitado o todavia no han recibido tratamiento adecuado</li>
+              <li>Louis Braille inventó el sistema táctil en <strong>1824</strong></li>
+            </ul>            
+            </article>
+        </div>
+         <h3 class="video-title">Conoce como se vive la discapacidad visual</h3>
+        <div class="video">
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/BqMd1W-M4Is?si=EY4y7PbvV8pkEdZO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+          </iframe>
+        </div>
+        <div class="mitos-section">
+          <h3 class="mitos-title">Mitos que necesitamos romper</h3>
+          <div class="mitos-grid">
+            <div class="mito-card">
+              <span class="mito-badge">Mito</span>
+              <p>"Las personas sordas pueden leer los labios perfectamente"</p>
+              <div class="realidad">
+                <span class="realidad-badge">Realidad</span>
+                <p>Solo el 30-40% de los sonidos del español son distinguibles por lectura labial. Es un complemento, no un reemplazo de la comunicación en señas.</p>
+              </div>
+            </div>
+            <div class="mito-card">
+              <span class="mito-badge">Mito</span>
+              <p>"El Braille está desapareciendo por la tecnología"</p>
+              <div class="realidad">
+                <span class="realidad-badge">Realidad</span>
+                <p>El Braille sigue siendo fundamental para la alfabetización. Los lectores de pantalla no reemplazan la lectura táctil para aprender a escribir.</p>
+              </div>
+            </div>
+            <div class="mito-card">
+              <span class="mito-badge">Mito</span>
+              <p>"La Lengua de Señas es igual en todo el mundo"</p>
+              <div class="realidad">
+                <span class="realidad-badge">Realidad</span>
+                <p>Cada país tiene su propia lengua de señas. La Lengua de Señas Argentina es distinta a la ASL (estadounidense) o la LSE (española).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <! tipos de bastones (discapacidad visual) !>
+      <div>
+        <h3>Tipos de bastones</h3>
+        <p>Un bastón ayuda a una persona con discapacidad visual a manejarse autonomamente en la calle, pero no todos los bastones significan lo mismo</p>
+         <ul class="listab">
+          <li class="bastones">
+            <img src="img/persona-baston-verde(2).png" alt="Imagen tipo ícono de una persona sosteniendo un bastón verde" class="img-baston">
+            <p class="explicacion">BASTÓN VERDE</p>
+            <p class="explicacion">Es usado por personas con Baja Visión</p>
+          </li>
+          <li class="bastones">
+            <img src="img/persona-baston-blanco(2).png" alt="imagen tipo icono de una persona sosteniendo un bastón blanco" class="img-baston">
+            <p class="explicacion">BASTÓN BLANCO</p>
+            <p class="explicacion">Es usado por personas con Ceguera</p>
+          </li>
+          <li class="bastones">
+            <img src="img/Persona-baston-blancorojo(2).png" alt="imagen tipo icono de una persona sosteniendo un bastón blanco y rojo" class="img-baston">
+            <p class="explicacion">BASTÓN BLANCO Y ROJO</p>
+            <p class="explicacion">Es usado por personas con Sordoceguera, 
+              que tienen una dificultad para ver y también para escuchar</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== LSA ===== -->
+    <section id="lsa" class="section-lsa" aria-labelledby="lsa-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Lengua de Señas Argentina</span>
+          <h2 id="lsa-title">Hablá con tus manos</h2>
+          <p class="section-desc">La LSA es una lengua visual-gestual completa, con gramática propia. Aprendé el abecedario dactilológico — la base para deletrear nombres y palabras.</p>
+        </div>
+
+        <div class="lsa-abecedario">
+          <div class="lsa-filter" role="toolbar" aria-label="Filtrar letras">
+            <button class="filter-btn active" data-filter="all">Todas</button>
+            <button class="filter-btn" data-filter="vocals">Vocales</button>
+            <button class="filter-btn" data-filter="consonants">Consonantes</button>
+          </div>
+          <div class="lsa-grid" id="lsaGrid" role="list" aria-label="Abecedario en lengua de señas argentina"></div>
+        </div>
+
+        <div class="lsa-frases">
+          <h3>Frases básicas en LSA</h3>
+          <div class="frases-grid">
+            <div class="frase-card" tabindex="0" role="button" aria-label="Hola - ver descripción de la seña">
+              <video class="frase-emoji" src="video/frases/hola.mp4" autoplay loop muted playsinline aria-hidden="true" onerror="this.onerror=null; this.style.display='none';"></video>
+              <div class="frase-texto">Hola</div>
+              <div class="frase-desc"> la mano abierta cerca de la sien o la frente y se realiza un pequeño movimiento hacia adelante o un ligero balanceo de dedos</div>
+            </div>
+            <div class="frase-card" tabindex="0" role="button" aria-label="Chau - ver descripción de la seña">
+              <video class="frase-emoji" src="video/frases/chau.mp4" autoplay loop muted playsinline aria-hidden="true" onerror="this.onerror=null; this.style.display='none';"></video>
+              <div class="frase-texto">Chau</div>
+              <div class="frase-desc">Hacer un gesto de despedida moviendo la mano hacia afuera</div>
+            </div>
+            <div class="frase-card" tabindex="0" role="button" aria-label="Te amo - ver descripción de la seña">
+              <video class="frase-emoji" src="video/frases/teamo.mp4" autoplay loop muted playsinline aria-hidden="true" onerror="this.onerror=null; this.style.display='none';"></video>
+              <div class="frase-texto">Te amo</div>
+              <div class="frase-desc">Mano extendida se apoya en el pecho y se dirige hacia afuera</div>
+            </div>
+            <div class="frase-card" tabindex="0" role="button" aria-label="De nada - ver descripción de la seña">
+              <video class="frase-emoji" src="video/frases/denada.mp4" autoplay loop muted playsinline aria-hidden="true" onerror="this.onerror=null; this.style.display='none';"></video>
+              <div class="frase-texto">De nada</div>
+              <div class="frase-desc">Mano abierta frente al cuerpo, leve movimiento hacia abajo</div>
+            </div>
+            <div class="frase-card" tabindex="0" role="button" aria-label="Nombre - ver descripción de la seña">
+              <video class="frase-emoji" src="video/frases/nombre.mp4" autoplay loop muted playsinline aria-hidden="true" onerror="this.onerror=null; this.style.display='none';"></video>
+              <div class="frase-texto">Nombre</div>
+              <div class="frase-desc">Índice y medio cruzados, pequeño golpe hacia adelante</div>
+            </div>
+            <div class="frase-card" tabindex="0" role="button" aria-label="Gracias - ver descripción de la seña">
+              <video class="frase-emoji" src="video/frases/gracias.mp4" autoplay loop muted playsinline aria-hidden="true" onerror="this.onerror=null; this.style.display='none';"></video>
+              <div class="frase-texto">Gracias</div>
+              <div class="frase-desc">Mano plana desde los labios hacia adelante</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lsa-quiz-section">
+          <h3>Practicá lo aprendido</h3>
+          <div class="quiz-container" id="lsaQuiz" role="region" aria-live="polite" aria-label="Quiz de LSA">
+            <div class="quiz-question" id="quizQuestion">
+              <p class="quiz-prompt">¿Qué letra representa esta seña?</p>
+              <div class="quiz-letter-display" id="quizLetterDisplay" aria-label="Letra a adivinar"></div>
+              <div class="quiz-options" id="quizOptions" role="group" aria-label="Opciones de respuesta"></div>
+              <p class="quiz-feedback" id="quizFeedback" role="alert" aria-live="assertive"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== BRAILLE ===== -->
+    <section id="braille" class="section-braille" aria-labelledby="braille-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Sistema Braille</span>
+          <h2 id="braille-title">Leé con las yemas<br />de los dedos</h2>
+          <p class="section-desc">El Braille usa combinaciones de 6 puntos en una celda de 2×3. Cada combinación representa una letra. Explorá los puntos — hacé hover o tocá cada celda.</p>
+        </div>
+
+        <div class="braille-intro">
+          <div class="braille-celda-explicacion" aria-label="Explicación de la celda Braille">
+            <div class="celda-visual" id="celdaExplicacion" aria-hidden="true">
+              <div class="punto-exp punto-exp-1" data-pos="1">1</div>
+              <div class="punto-exp punto-exp-2" data-pos="2">2</div>
+              <div class="punto-exp punto-exp-3" data-pos="3">3</div>
+              <div class="punto-exp punto-exp-4" data-pos="4">4</div>
+              <div class="punto-exp punto-exp-5" data-pos="5">5</div>
+              <div class="punto-exp punto-exp-6" data-pos="6">6</div>
+            </div>
+            <p class="celda-desc">Una celda Braille tiene 6 posiciones numeradas. La combinación de puntos activos define cada letra.</p>
+          </div>
+        </div>
+
+        <div class="braille-abecedario">
+          <div class="braille-grid" id="brailleGrid" role="list" aria-label="Abecedario en Braille interactivo"></div>
+        </div>
+
+        <div class="braille-traductor">
+          <h3>Traductor interactivo</h3>
+          <div class="traductor-container">
+            <div class="traductor-input">
+              <label for="textoTraducir" class="traductor-label">Escribí texto en español</label>
+              <input 
+                type="text" 
+                id="textoTraducir" 
+                class="traductor-field" 
+                placeholder="Ej: hola" 
+                maxlength="20"
+                aria-describedby="traductor-hint"
+              />
+              <span id="traductor-hint" class="traductor-hint">Máximo 20 caracteres. Solo letras a-z.</span>
+            </div>
+            <div class="traductor-output" id="traductorOutput" role="region" aria-label="Resultado en Braille" aria-live="polite">
+              <p class="traductor-placeholder">El resultado aparecerá acá</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+      <!-- ===== MEMOTEST BRAILLE ===== -->
+      <div>
+        <h3 id="ttlgm">A practicar!</h3>
+        <p id="consigna">Uní la letra en braille con la de escritura tradicional</p>
+        <section aria-label="juego braille" class="MainGame">
+          <ul role="list" class="grillaCartas">
+            <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra A braille"
+                aria-pressed="false"
+                data-letra="A"
+                data-tipo="braille">
+                <span aria-hidden ="true" class="celda">⠁</span>
+              </button>
+            </li >
+             <li class="contenedorCarta">
+              <button
+                class="carta"
+                aria-label="letra B braille"
+                aria-pressed="false"
+                data-letra="B"
+                data-tipo="braille">
+                <span aria-hidden ="true" class="celda">⠃</span>
+              </button>
+            </li>
+             <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra C braille"
+                aria-pressed="false"
+                data-letra="C"
+                data-tipo="braille">
+                <span aria-hidden ="true" class="celda">⠉</span>
+              </button>
+            </li>
+             <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra D braille"
+                aria-pressed="false"
+                data-letra="D"
+                data-tipo="braille">
+                <span aria-hidden ="true" class="celda">⠙</span>
+              </button>
+            </li>
+             <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra E braille"
+                aria-pressed="false"
+                data-letra="E"
+                data-tipo="braille">
+                <span aria-hidden ="true" class="celda">⠑</span>
+              </button>
+            </li>
+             <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra F braille"
+                aria-pressed="false"
+                data-letra="F"
+                data-tipo="braille">
+                <span aria-hidden ="true" class="celda">⠋</span>
+              </button>
+            </li>
+             <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra G braille"
+                aria-pressed="false"
+                data-letra="G"
+                data-tipo="braille">
+                <span aria-hidden ="true" class="celda">⠛</span>
+              </button>
+            </li>
+             <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra H braille"
+                aria-pressed="false"
+                data-letra="H"
+                data-tipo="braille">
+                <span aria-hidden ="true" class="celda">⠓</span>
+              </button>
+            </li>
+             <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra I braille"
+                aria-pressed="false"
+                data-letra="I"
+                data-tipo="braille">
+                <span aria-hidden ="true" class="celda">⠊</span>
+              </button>
+            </li>
+             <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra J braille"
+                aria-pressed="false"
+                data-letra="J"
+                data-tipo="braille">
+                <span aria-hidden ="true" class="celda">⠚</span>
+              </button>
+            </li>
+             <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra K braille"
+                aria-pressed="false"
+                data-letra="K"
+                data-tipo="braille">
+                <span aria-hidden ="true" class="celda">⠅</span>
+              </button>
+            </li>
+             <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra L braille"
+                aria-pressed="false"
+                data-letra="L"
+                data-tipo="braille">
+                <span aria-hidden ="true" class="celda">⠇</span>
+              </button>
+            </li>
+             <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra M braille"
+                aria-pressed="false"
+                data-letra="M"
+                data-tipo="braille">
+                <span aria-hidden ="true" class="celda">⠍</span>
+              </button>
+            </li>
+             <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra N braille"
+                aria-pressed="false"
+                data-letra="N"
+                data-tipo="braille">
+                <span aria-hidden ="true" class="celda">⠝</span>
+              </button>
+            </li>
+             <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra O braille"
+                aria-pressed="false"
+                data-letra="O"
+                data-tipo="braille">
+                <span aria-hidden ="true" class="celda">⠕</span>
+              </button>
+            </li>
+             <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra P braille"
+                aria-pressed="false"
+                data-letra="P"
+                data-tipo="braille">
+                <span aria-hidden ="true" class="celda">⠏</span>
+              </button>
+            </li>
+             <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra Q braille"
+                aria-pressed="false"
+                data-letra="Q"
+                data-tipo="braille">
+                <span aria-hidden ="true" class="celda">⠟</span>
+              </button>
+            </li>
+             <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra R braille"
+                aria-pressed="false"
+                data-letra="R"
+                data-tipo="braille">
+                <span aria-hidden ="true" class="celda">⠗</span>
+              </button>
+            </li>
+            <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra S braille"
+                aria-pressed="false"
+                data-letra="S"
+                data-tipo="braille">
+                <span aria-hidden ="true" class="celda">⠎</span>
+              </button>
+            </li>
+             <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra T braille"
+                aria-pressed="false"
+                data-letra="T"
+                data-tipo="braille">
+                <span aria-hidden ="true" class="celda">⠞</span>
+              </button>
+            </li>
+             <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra U braille"
+                aria-pressed="false"
+                data-letra="U"
+                data-tipo="braille">
+                <span aria-hidden ="true" class="celda">⠥</span>
+              </button>
+            </li>
+             <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra V braille"
+                aria-pressed="false"
+                data-letra="V"
+                data-tipo="braille">
+                <span aria-hidden ="true" class="celda">⠧</span>
+              </button>
+            </li>
+             <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra w braille"
+                aria-pressed="false"
+                data-letra="W"
+                data-tipo="braille">
+                <span aria-hidden ="true" class="celda">⠺</span>
+              </button>
+            </li>
+             <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra X braille"
+                aria-pressed="false"
+                data-letra="X"
+                data-tipo="braille">
+                <span aria-hidden ="true" class="celda">⠭</span>
+              </button>
+            </li>
+             <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra Y braille"
+                aria-pressed="false"
+                data-letra="Y"
+                data-tipo="braille">
+                <span aria-hidden ="true" class="celda">⠽</span>
+              </button>
+            </li>
+             <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra Z braille"
+                aria-pressed="false"
+                data-letra="Z"
+                data-tipo="braille">
+                <span aria-hidden ="true" class="celda">⠵</span>
+              </button>
+            </li>
+             <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra A"
+                aria-pressed="false"
+                data-letra="A"
+                data-tipo="texto">
+                <span aria-hidden ="true" class="celda">A</span>
+              </button>
+            </li>
+            <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra B"
+                aria-pressed="false"
+                data-letra="B"
+                data-tipo="texto">
+                <span aria-hidden ="true" class="celda">B</span>
+              </button>
+            </li>
+            <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra C"
+                aria-pressed="false"
+                data-letra="C"
+                data-tipo="texto">
+                <span aria-hidden ="true" class="celda">C</span>
+              </button>
+            </li>
+            <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra D"
+                aria-pressed="false"
+                data-letra="D"
+                data-tipo="texto">
+                <span aria-hidden ="true" class="celda">D</span>
+              </button>
+            </li>
+            <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra E"
+                aria-pressed="false"
+                data-letra="E"
+                data-tipo="texto">
+                <span aria-hidden ="true" class="celda">E</span>
+              </button>
+            </li>
+            <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra F"
+                aria-pressed="false"
+                data-letra="F"
+                data-tipo="texto">
+                <span aria-hidden ="true" class="celda">F</span>
+              </button>
+            </li>
+            <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra G"
+                aria-pressed="false"
+                data-letra="G"
+                data-tipo="texto">
+                <span aria-hidden ="true" class="celda">G</span>
+              </button>
+            </li>
+            <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra H"
+                aria-pressed="false"
+                data-letra="H"
+                data-tipo="texto">
+                <span aria-hidden ="true" class="celda">H</span>
+              </button>
+            </li>
+            <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra I"
+                aria-pressed="false"
+                data-letra="I"
+                data-tipo="texto">
+                <span aria-hidden ="true" class="celda">I</span>
+              </button>
+            </li>
+            <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra J"
+                aria-pressed="false"
+                data-letra="J"
+                data-tipo="texto">
+                <span aria-hidden ="true" class="celda">J</span>
+              </button>
+            </li>
+            <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra K"
+                aria-pressed="false"
+                data-letra="K"
+                data-tipo="texto">
+                <span aria-hidden ="true" class="celda">K</span>
+              </button>
+            </li>
+            <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra L"
+                aria-pressed="false"
+                data-letra="L"
+                data-tipo="texto">
+                <span aria-hidden ="true" class="celda">L</span>
+              </button>
+            </li>
+            <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra N"
+                aria-pressed="false"
+                data-letra="N"
+                data-tipo="texto">
+                <span aria-hidden ="true" class="celda">N</span>
+              </button>
+            </li>
+            <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra M"
+                aria-pressed="false"
+                data-letra="M"
+                data-tipo="texto">
+                <span aria-hidden ="true" class="celda">M</span>
+              </button>
+            </li>
+            <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra O"
+                aria-pressed="false"
+                data-letra="O"
+                data-tipo="texto">
+                <span aria-hidden ="true" class="celda">O</span>
+              </button>
+            </li>
+            <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra P"
+                aria-pressed="false"
+                data-letra="P"
+                data-tipo="texto">
+                <span aria-hidden ="true" class="celda">P</span>
+              </button>
+            </li>
+            <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra Q"
+                aria-pressed="false"
+                data-letra="Q"
+                data-tipo="texto">
+                <span aria-hidden ="true" class="celda">Q</span>
+              </button>
+            </li>
+            <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra R"
+                aria-pressed="false"
+                data-letra="R"
+                data-tipo="texto">
+                <span aria-hidden ="true" class="celda">R</span>
+              </button>
+            </li>
+            <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra S"
+                aria-pressed="false"
+                data-letra="S"
+                data-tipo="texto">
+                <span aria-hidden ="true" class="celda">S</span>
+              </button>
+            </li>
+            <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra T"
+                aria-pressed="false"
+                data-letra="T"
+                data-tipo="texto">
+                <span aria-hidden ="true" class="celda">T</span>
+              </button>
+            </li>
+            <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra U"
+                aria-pressed="false"
+                data-letra="U"
+                data-tipo="texto">
+                <span aria-hidden ="true" class="celda">U</span>
+              </button>
+            </li>
+            <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra V"
+                aria-pressed="false"
+                data-letra="V"
+                data-tipo="texto">
+                <span aria-hidden ="true" class="celda">V</span>
+              </button>
+            </li>
+            <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra W"
+                aria-pressed="false"
+                data-letra="W"
+                data-tipo="texto">
+                <span aria-hidden ="true" class="celda">W</span>
+              </button>
+            </li>
+            <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra X"
+                aria-pressed="false"
+                data-letra="X"
+                data-tipo="texto">
+                <span aria-hidden ="true" class="celda">X</span>
+              </button>
+            </li>
+            <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra Y"
+                aria-pressed="false"
+                data-letra="Y"
+                data-tipo="texto">
+                <span aria-hidden ="true" class="celda">Y</span>
+              </button>
+            </li>
+            <li class="contenedorCarta">
+              <button 
+                class="carta"
+                aria-label="letra Z"
+                aria-pressed="false"
+                data-letra="Z"
+                data-tipo="texto">
+                <span aria-hidden ="true" class="celda">Z</span>
+              </button>
+            </li>
+          </ul>
+        </section>
+          <div aria-live="polite" aria-atomic="true"id="estado-juego" class="estado-juego"></div>
+      </div>
+    </section>
+
+    <!-- ===== RECURSOS ===== -->
+    <section id="recursos" class="section-recursos" aria-labelledby="recursos-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Seguí aprendiendo</span>
+          <h2 id="recursos-title">Recursos para profundizar</h2>
+        </div>
+        <div class="recursos-grid">
+          <a href="https://www.once.es/servicios-sociales/braille" target="_blank" rel="noopener noreferrer" class="recurso-card" aria-label="ONCE - recursos de Braille">
+            <span class="recurso-icon" aria-hidden="true">📖</span>
+            <div>
+              <strong>Aprende Braille</strong>
+              <p>Materiales y guías para aprender el sistema Braille desde cero</p>
+            </div>
+            <span class="recurso-arrow" aria-hidden="true">→</span>
+          </a>
+          <div class="recurso-card recurso-card-expandible">
+            <button
+              type="button"
+              class="recurso-toggle"
+              id="lsaResourcesToggle"
+              aria-expanded="false"
+              aria-controls="lsaResourcesPanel">
+              <span class="recurso-icon" aria-hidden="true">📖</span>
+              <div>
+                <strong>Aprende LSA</strong>
+                <p>Cursos, videos y materiales para aprender Lengua de Señas Argentina</p>
+              </div>
+              <span class="recurso-arrow recurso-arrow-toggle" aria-hidden="true">▾</span>
+            </button>
+            <ul class="recurso-sublinks" id="lsaResourcesPanel" role="list">
+              <!-- ===== AGREGAR ACÁ LOS LINKS DIRECTOS DE APRENDE LSA ===== -->
+              <li role="listitem">
+                <a href="https://youtube.com/@lsacomunicar?si=GWABApWSchQbc_f5" target="_blank" rel="noopener noreferrer"> Canal YT "Lengua de señas argentinas"  </a>
+              </li>
+              <li role="listitem">
+                <a href="https://youtube.com/@pilaracosta22?si=FTC9Z0006zPXzjeG" target="_blank" rel="noopener noreferrer"> Pilar Acosta </a>
+              </li>
+              <li role="listitem">
+                <a href="https://noformal.org/inscripcion/grid_oferta_curso_todos/" target="_blank" rel="noopener noreferrer">🎓 ENOF — Curso de LSA</a>
+              </li>
+              <li role="listitem">
+                <a href="https://buenosaires.gob.ar/gcaba_historico/informe/tecnicatura-superior-en-interpretacion-de-lengua-de-senas-argentina-sordos-e-hipoacusicos" target="_blank" rel="noopener noreferrer">🏫 Tecnicatura de Intérprete LSA (gratuita)</a>
+              </li>
+              <li role="listitem">
+                <a href="https://cas.org.ar/senario-de-terminos-y-expresiones-en-lengua-de-senas-argentina/" target="_blank" rel="noopener noreferrer">📄 CAS — Señario 1</a>
+              </li>
+              <li role="listitem">
+                <a href="https://cas.org.ar/senario-de-terminos-y-expresiones-en-lengua-de-senas-argentina-vol-2/" target="_blank" rel="noopener noreferrer">📄 CAS — Señario 2</a>
+              </li>
+              <li role="listitem">
+                <a href="https://www.asamutual.org.ar/" target="_blank" rel="noopener noreferrer">🤝 ONG — LSA para personas sordas (alfabetización)</a>
+              </li>
+              <!-- ===== FIN LINKS APRENDE LSA ===== -->
+            </ul>
+          </div>
+          <a href="https://www.cultura.gob.ar/" target="_blank" rel="noopener noreferrer" class="recurso-card" aria-label="Ministerio de Cultura Argentina - recurso externo">
+            <span class="recurso-icon" aria-hidden="true">🏛️</span>
+            <div>
+              <strong>ANSOC / SENADIS</strong>
+              <p>Organismos nacionales de atención a personas con discapacidad en Argentina</p>
+            </div>
+            <span class="recurso-arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="https://buenosaires.gob.ar/gcaba_historico/vicejefatura/bienestar-integral/copidis/apoyo-para-la-vida-independiente/tramites-accesibles-servicio-de-interpretes-de-lengua-de-senas" target="_blank" rel="noopener noreferrer" class="recurso-card" aria-label="Intérpretes de LSA en Argentina">
+            <span class="recurso-icon" aria-hidden="true">🤟</span>
+            <div>
+              <strong>Red de Intérpretes LSA</strong>
+              <p>Encontrá intérpretes certificados de Lengua de Señas Argentina</p>
+            </div>
+            <span class="recurso-arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="https://buenosaires.gob.ar/gcaba_historico/vicejefatura/ba-discapacidad/glosario-de-aplicaciones-accesibles" target="_blank" rel="noopener noreferrer" class="recurso-card" aria-label="Aplicaciones accesibles">
+            <span class="recurso-icon" aria-hidden="true">📱</span>
+            <div>
+              <strong>Apps Accesibles</strong>
+              <p>Tecnología asistiva: lectores de pantalla, apps de señas y más</p>
+            </div>
+            <span class="recurso-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-text">SEY<strong>RE</strong></span>
+        <p>Un proyecto educativo abierto sobre accesibilidad, LSA y Braille para toda la Argentina.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Secciones</h4>
+        <ul>
+          <li><a href="#concientizacion">Concientización</a></li>
+          <li><a href="#lsa">Aprender LSA</a></li>
+          <li><a href="#braille">Aprender Braille</a></li>
+          <li><a href="#recursos">Recursos</a></li>
+        </ul>
+      </div>
+      <div class="footer-accesibilidad">
+        <h4>Accesibilidad</h4>
+        <p>Este sitio cumple con pautas WCAG 2.1 nivel AA. Usá <kbd>Tab</kbd> para navegar con teclado.</p>
+        <button class="btn-accesible btn-accesible-footer" id="toggleAccesibleFooter" aria-pressed="false">
+          Activar modo accesible
+        </button>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Hecho con ❤️ para la comunidad sorda y ciega de Argentina · 2026</p>
+    </div>
+  </footer>
+
+  <!-- PANEL MODO ACCESIBLE -->
+  <div class="panel-accesible" id="panelAccesible" role="dialog" aria-modal="true" aria-labelledby="panelTitle" aria-hidden="true">
+    <div class="panel-header">
+      <h2 id="panelTitle">Modo Accesible</h2>
+      <button class="panel-close" id="panelClose" aria-label="Cerrar panel accesible">✕</button>
+    </div>
+    <div class="panel-body">
+      <div class="panel-opcion">
+        <label class="toggle-label" for="toggleAltoContraste">
+          <span>Alto contraste</span>
+          <input type="checkbox" id="toggleAltoContraste" role="switch" aria-checked="false" />
+          <span class="toggle-slider" aria-hidden="true"></span>
+        </label>
+        <p class="panel-desc">Aumenta el contraste para mejorar la legibilidad</p>
+      </div>
+      <div class="panel-opcion">
+        <label class="toggle-label" for="toggleFuenteGrande">
+          <span>Texto grande</span>
+          <input type="checkbox" id="toggleFuenteGrande" role="switch" aria-checked="false" />
+          <span class="toggle-slider" aria-hidden="true"></span>
+        </label>
+        <p class="panel-desc">Aumenta el tamaño del texto en toda la página</p>
+      </div>
+      <div class="panel-opcion">
+        <label class="toggle-label" for="toggleSinAnimaciones">
+          <span>Reducir movimiento</span>
+          <input type="checkbox" id="toggleSinAnimaciones" role="switch" aria-checked="false" />
+          <span class="toggle-slider" aria-hidden="true"></span>
+        </label>
+        <p class="panel-desc">Desactiva animaciones para menor distracción</p>
+      </div>
+      <div class="panel-opcion">
+        <label class="toggle-label" for="toggleEspaciado">
+          <span>Mayor espaciado</span>
+          <input type="checkbox" id="toggleEspaciado" role="switch" aria-checked="false" />
+          <span class="toggle-slider" aria-hidden="true"></span>
+        </label>
+        <p class="panel-desc">Aumenta el espacio entre líneas y párrafos</p>
+      </div>
+      <div class="panel-opcion">
+        <label class="toggle-label" for="toggleCursor">
+          <span>Cursor grande</span>
+          <input type="checkbox" id="toggleCursor" role="switch" aria-checked="false" />
+          <span class="toggle-slider" aria-hidden="true"></span>
+        </label>
+        <p class="panel-desc">Usa un cursor de mayor tamaño y visibilidad</p>
+      </div>
+    </div>
+  </div>
+  <div class="panel-overlay" id="panelOverlay" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
