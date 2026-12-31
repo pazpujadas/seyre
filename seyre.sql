@@ -21,8 +21,8 @@ id_ingreso INT(10) FOREIGN KEY NOT NULL
 
 */ -- volcando datos para la tabla de datos básicos -- */
 INSERT INTO datos_ingreso (id_ingreso, nombre, apellido, clave, mail) VALUES
-(1, 'Juan', 'Perez', '1234', 'ejemplo@gmail'),
-(2, 'Paz', 'pujadas', 'dev12', 'paz.pujadaa@gmail.com'),
+(1, 'Juan', 'Perez', '1243', 'ejemplo@gmail'),
+(2, 'Paz', 'pujadas', 'dev27', 'paz.pujadaa@gmail.com'),
 
 */ -- volcando datos para la tabla de datos de aprendizaje -- */
 INSERT INTO datos_aprendizaje (id_modo_aprendizaje, edad, discapacidad, aprende_braille, aprende_lsa, id_ingreso) VALUES
